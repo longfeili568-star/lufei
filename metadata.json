@@ -1,0 +1,6 @@
+{
+  "name": "Xunfei Spark CC-Switch Gateway",
+  "description": "Companion visual utility and proxy server to configure and bridge Xunfei Xingchen MaaS API endpoints (such as Qwen) into CC Switch and Claude Code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
